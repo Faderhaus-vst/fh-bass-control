@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins (Strich 12, runde Enden) -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#e0603e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bass Control: tiefe Welle, oben an einer Grenze abgeflacht -->
+    <path d="M52 128 C68 88 80 84 96 84 H118 C132 84 140 104 148 128 C160 168 172 180 188 180 C198 180 204 170 208 160"/>
+  </g>
+  <g fill="none" stroke="#e0603e" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14" stroke-opacity="0.7">
+    <path d="M56 66 H204"/>
+  </g>
+</svg>
